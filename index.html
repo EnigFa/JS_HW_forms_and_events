@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Форма користувача</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <form id="userForm" class="form">
+        <h1>Реєстрація користувача</h1>
+
+        <div class="row">
+          <div class="field">
+            <label for="firstName">Ім'я</label>
+            <input type="text" id="firstName" />
+          </div>
+
+          <div class="field">
+            <label for="lastName">Прізвище</label>
+            <input type="text" id="lastName" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="text" id="email" />
+        </div>
+
+        <div class="field">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" />
+        </div>
+
+        <div class="field">
+          <label for="birthDate">Дата народження</label>
+          <input type="date" id="birthDate" />
+        </div>
+
+        <div class="field">
+          <label for="phone">Телефон</label>
+          <input type="text" id="phone" placeholder="+380XXXXXXXXX" />
+        </div>
+
+        <div class="field">
+          <label for="country">Країна</label>
+          <select id="country">
+            <option value="Україна">Україна</option>
+            <option value="Німеччина">Німеччина</option>
+            <option value="Польща">Польща</option>
+            <option value="Франція">Франція</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Стать</label>
+          <div class="inline">
+            <label
+              ><input type="radio" name="gender" id="male" value="Чоловік" />
+              Чоловік</label
+            >
+            <label
+              ><input type="radio" name="gender" id="female" value="Жінка" />
+              Жінка</label
+            >
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Навички</label>
+          <div class="inline skills" id="skillsBlock">
+            <label
+              ><input type="checkbox" class="skill" value="HTML" /> HTML</label
+            >
+            <label
+              ><input type="checkbox" class="skill" value="CSS" /> CSS</label
+            >
+            <label
+              ><input type="checkbox" class="skill" value="JavaScript" />
+              JavaScript</label
+            >
+            <label><input type="checkbox" class="skill" value="C#" /> C#</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="comment">Коментар</label>
+          <textarea id="comment" rows="5"></textarea>
+        </div>
+
+        <div class="field agree" id="agreeBlock">
+          <label><input type="checkbox" id="agree" /> Я погоджуюсь</label>
+        </div>
+
+        <button type="submit">Надіслати</button>
+
+        <div id="message"></div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
